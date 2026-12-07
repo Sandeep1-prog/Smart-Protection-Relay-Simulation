@@ -1,0 +1,40 @@
+{
+  "relay_settings": {
+    "v_nominal_rms": 230.0,
+    "v_safe_band_rms": [
+      207.0,
+      253.0
+    ],
+    "voltage_delay_s": 0.1,
+    "i_pickup_a": 12.0,
+    "i_instant_a": 50.0,
+    "tms": 0.05
+  },
+  "scenarios": {
+    "inrush_ride_through": {
+      "tripped": false,
+      "reason": "None",
+      "trip_time_s": null
+    },
+    "sustained_overload_24a": {
+      "tripped": true,
+      "reason": "IDMT Overcurrent (ANSI 51)",
+      "trip_time_s": 0.7004
+    },
+    "short_circuit_65a": {
+      "tripped": true,
+      "reason": "Instantaneous Overcurrent (ANSI 50)",
+      "trip_time_s": 0.2034
+    },
+    "under_voltage_185v": {
+      "tripped": true,
+      "reason": "Under-Voltage (ANSI 27)",
+      "trip_time_s": 0.3524
+    },
+    "over_voltage_265v": {
+      "tripped": true,
+      "reason": "Over-Voltage (ANSI 59)",
+      "trip_time_s": 0.3538
+    }
+  }
+}
